@@ -123,7 +123,7 @@ def campaign_details(cid: str) -> dict:
         info["rate"] = m.group(1).replace(" ", "") + "/1K"
     for line in md.splitlines():
         low = line.lower()
-        if info["remaining"] is None and "remaining" in low and "$" in line:
+        if info["remaining"] is None and ("remaining" in low or "budget left" in low) and "$" in line:
             info["remaining"] = money(line)
         elif info["budget"] is None and re.match(r"^\s*-\s*(total\s+)?budget\s*:", low):
             info["budget"] = money(line)
