@@ -81,6 +81,27 @@
   "fba5eb2b-624a-41d6-a6c7-4519e2877e2c",
   "ff5ccfe9-84ea-47a5-a96e-9dd3d2e11aff"
  ],
+ "ClipHouse": [
+  "1487da74-2bac-4869-8e52-75c3cac1080a",
+  "17b82275-3799-4dcc-85f7-000f72a7ca43",
+  "3e619c6c-60c4-43de-bda8-7131d0390c60",
+  "3f3a3009-30ed-4e34-8122-4973115c7e23",
+  "4705f25d-6347-4dba-b503-8269b620b970",
+  "6cdc7750-6d95-476e-82b9-45aeb4a843aa",
+  "746ee6ec-3711-48e2-ac09-bd59accf8994",
+  "7605a248-0e85-4a03-a74f-66b1d0dcb2a9",
+  "7ac473b4-7490-49ae-9cd7-777016da3be7",
+  "97d9d842-87e4-4119-9583-49e90b33faaa",
+  "c04929aa-773e-4559-b91c-32b1e9a9d70d",
+  "c0a58da2-078f-438c-b399-4e0e0c67b19f",
+  "c8248144-389f-411c-9940-5abbb0a5f2ce",
+  "d300fea8-aee3-4b99-b60b-73c898d05040",
+  "d5af416e-fb9b-49ec-b682-a9e1c2e4737a",
+  "dc2ed48b-cd6d-43bb-8bab-70c960a3696e",
+  "e509f6d0-13bf-42bc-8450-09e12c216c33",
+  "f54dd017-cca5-4bf9-abc3-6b69545f814b",
+  "f883c9d9-4bf6-4a51-9809-3cbe7d409524"
+ ],
  "Reach": [
   "02e225e3-4d3b-4a7f-adff-efa3de957145",
   "03bda4fd-3474-4b1e-a914-88aaf3ac8372",
@@ -162,5 +183,12 @@
   "f333cbc7-98e2-4da2-ae9a-5450969e8732",
   "f61f31ed-09bf-4394-8309-4533cbebcabe",
   "fc194db2-7097-4dcf-812e-e3d325d51e6a"
- ]
+ ],
+ "_joined": {
+  "e509f6d0-13bf-42bc-8450-09e12c216c33": {
+   "alerted": [],
+   "name": "Backyard Breaks [Clipping Campaign]",
+   "status": "Accepting clips"
+  }
+ }
 }
