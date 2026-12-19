@@ -158,6 +158,7 @@
   "8919a588-b5d7-41a8-8073-e0eabb1773e8",
   "8cca0d41-261d-4388-95e0-2b0e5873628c",
   "938147e3-328b-4700-b53c-a2b327556c0b",
+  "97924902-e644-4a71-9215-2b6ac8505e3d",
   "a2730f07-3202-4e24-8b92-9d7a34e29383",
   "a2a0e028-45d8-4b11-8276-5d7d7fb22cab",
   "aaa8040b-5011-4254-93aa-d3f5ae4d9a0b",
@@ -186,7 +187,10 @@
  ],
  "_joined": {
   "e509f6d0-13bf-42bc-8450-09e12c216c33": {
-   "alerted": [],
+   "alerted": [
+    5,
+    20
+   ],
    "name": "Backyard Breaks [Clipping Campaign]",
    "status": "Accepting clips"
   }
