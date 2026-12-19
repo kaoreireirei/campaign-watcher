@@ -1,8 +1,7 @@
 name: Campaign watcher
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"    # every 5 minutes, GitHub's fastest (runs can start a few minutes late)
+  # The every-minute check now runs on Cloudflare. This stays as a manual backup.
   workflow_dispatch:          # lets you press "Run workflow" to test it
 
 permissions:
