@@ -2,8 +2,8 @@ name: Campaign watcher
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
-  workflow_dispatch:
+    - cron: "*/5 * * * *"    # every 5 minutes, GitHub's fastest (runs can start a few minutes late)
+  workflow_dispatch:          # lets you press "Run workflow" to test it
 
 permissions:
   contents: write
@@ -27,6 +27,8 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_USER_ID: ${{ secrets.DISCORD_USER_ID }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          JOINED_CHANNEL_ID: ${{ secrets.JOINED_CHANNEL_ID }}
         run: python campaign_watch.py
 
       - name: Save seen campaigns
